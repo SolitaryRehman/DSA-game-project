@@ -12,3 +12,4 @@
 "/project files/Content/Levels/LevelPrototyping/Teleporter_Level.uasset" -filter -diff -merge -text
 "/project files/Content/Levels/NPCLevel.umap" -filter -diff -merge -text
 "/project files/Content/Levels/RagdollLevel.umap" -filter -diff -merge -text
+"/project files/Content/Blueprints/TimeTrial/*.uasset" -filter -diff -merge -text
