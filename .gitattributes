@@ -1,3 +1,14 @@
 *.uasset filter=lfs diff=lfs merge=lfs -text
 *.umap filter=lfs diff=lfs merge=lfs -text
 *.bin filter=lfs diff=lfs merge=lfs -text
+
+# Small project-specific assets stored directly in Git.
+"/project files/Content/Blueprints/Berserker_Mover_Ragdoll.uasset" -filter -diff -merge -text
+"/project files/Content/Blueprints/GM_Sandbox_Ragdoll.uasset" -filter -diff -merge -text
+"/project files/Content/Blueprints/PC_Sandbox.uasset" -filter -diff -merge -text
+"/project files/Content/Characters/Berserker/M_Berserker_Cape.uasset" -filter -diff -merge -text
+"/project files/Content/Characters/Berserker/PHYS_Berserker_Cape.uasset" -filter -diff -merge -text
+"/project files/Content/Characters/Berserker/berserker-armor.uasset" -filter -diff -merge -text
+"/project files/Content/Levels/LevelPrototyping/Teleporter_Level.uasset" -filter -diff -merge -text
+"/project files/Content/Levels/NPCLevel.umap" -filter -diff -merge -text
+"/project files/Content/Levels/RagdollLevel.umap" -filter -diff -merge -text

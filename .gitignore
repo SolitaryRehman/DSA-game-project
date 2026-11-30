@@ -1,0 +1,27 @@
+# Unreal caches, builds, and local editor state
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.idea/
+*.sln
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.sdf
+*.xcodeproj/
+*.xcworkspace/
+
+# Local editor integrations and agent configuration
+.codex/
+.mcp.json
+/project files/Config/DefaultEditorPerProjectUserSettings.ini
+/project files/Plugins/Monolith/
+/project files/Plugins/PinWright/
+
+# Operating system and tool caches
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
