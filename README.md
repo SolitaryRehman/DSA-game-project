@@ -162,6 +162,7 @@ Sound is event-driven rather than hard-coded:
 ## Credits
 
 - **Game Animation Sample Project (GASP):** Epic Games, for the Motion Matching setup and animation set
+- **Greatsword mesh:** [Dragon Slayer (bloodstained)](https://sketchfab.com/3d-models/dragon-slayer-bloodstained-f3a5c5bc520c470b894eca4cd0c62d75) by [keZmo](https://sketchfab.com/keZmo), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The GLB is the unmodified Sketchfab download.
 - **Character & animations:** [ScetchFab / Mixamo, as applicable]
 - **Sound effects:** 
 - **Unreal Engine:** Epic Games
