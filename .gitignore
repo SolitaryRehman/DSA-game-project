@@ -20,11 +20,6 @@ Saved/
 /project files/Plugins/Monolith/
 /project files/Plugins/PinWright/
 
-# Raw Mixamo exports are kept locally for Unreal import.
-/project files/Content/Animations/Great Sword*.fbx
-/project files/Content/Animations/Draw A Great Sword *.fbx
-/project files/Content/Animations/Sheath A Great Sword *.fbx
-
 # Operating system and tool caches
 .DS_Store
 Thumbs.db
